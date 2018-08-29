@@ -1,1 +1,1 @@
-![Edges Example](https://ibb.co/hcYkL9)
+![Edges Example](https://preview.ibb.co/f5xC09/ob_ex.png)
